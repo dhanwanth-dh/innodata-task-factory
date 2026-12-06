@@ -1,0 +1,8 @@
+{
+    "jobs_dir": "logs/oracle",
+    "tasks": [
+        {
+            "path": "tasks/sample-task-1"
+        }
+    ]
+}

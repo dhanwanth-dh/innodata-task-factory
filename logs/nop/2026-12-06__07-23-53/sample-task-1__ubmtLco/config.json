@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "tasks/sample-task-1"
+    },
+    "trial_name": "sample-task-1__ubmtLco",
+    "trials_dir": "logs/nop/2026-12-06__07-23-53",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "2857cbe2-285e-4d95-95b7-ec2fe52f73c3"
+}

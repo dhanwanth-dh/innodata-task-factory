@@ -1,0 +1,5 @@
+[
+  "test_task_1.py::test_validate_range_exists",
+  "test_task_1.py::test_validate_range_passes",
+  "test_task_1.py::test_validate_range_raises"
+]

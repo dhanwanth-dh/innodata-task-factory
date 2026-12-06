@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "tasks/sample-task-1"
+    },
+    "trial_name": "sample-task-1__8xgGACR",
+    "trials_dir": "logs/nop/2026-12-06__07-52-26",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "06e23fe3-1b5e-48de-9c11-d942a28dea03"
+}

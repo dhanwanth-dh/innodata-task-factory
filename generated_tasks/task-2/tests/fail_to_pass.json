@@ -1,0 +1,5 @@
+[
+  "test_task_2.py::test_styled_error_exists",
+  "test_task_2.py::test_styled_error_writes_to_stderr",
+  "test_task_2.py::test_styled_error_signature"
+]

@@ -1,0 +1,5 @@
+[
+  "tests/test_basic.py::test_basic_functionality",
+  "tests/test_basic.py::test_repr",
+  "tests/test_testing.py::test_runner"
+]

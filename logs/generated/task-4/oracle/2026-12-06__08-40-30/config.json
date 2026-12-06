@@ -1,0 +1,9 @@
+{
+    "job_name": "2026-12-06__08-40-30",
+    "jobs_dir": "/workspaces/innodata-task-factory/logs/generated/task-4/oracle",
+    "tasks": [
+        {
+            "path": "/workspaces/innodata-task-factory/generated_tasks/task-4"
+        }
+    ]
+}

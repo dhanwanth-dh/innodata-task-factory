@@ -1,0 +1,164 @@
+{
+  "summary": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  "tasks": [
+    {
+      "slug": "task-1",
+      "area": "option validation",
+      "name": "innodata/click-option-range-validator",
+      "generation": {
+        "slug": "task-1",
+        "repaired": true,
+        "repair_log": [
+          {
+            "attempt": 1,
+            "status": "pass"
+          }
+        ]
+      },
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "nop_pass": true,
+      "oracle_pass": true,
+      "nop_details": {
+        "agent": "nop",
+        "reward": 0.0,
+        "exit_code": 0,
+        "output_tail": "\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 32s\nResults written to \n/workspaces/innodata-task-factory/logs/generated/task-1/nop/2026-12-06__08-36-30\n/result.json\nInspect results by running `harbor view \n/workspaces/innodata-task-factory/logs/generated/task-1/nop`\nShare results by running `harbor upload \n/workspaces/innodata-task-factory/logs/generated/task-1/nop/2026-12-06__08-36-30\n`\n\n"
+      },
+      "oracle_details": {
+        "agent": "oracle",
+        "reward": 1.0,
+        "exit_code": 0,
+        "output_tail": "rials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 23s\nResults written to \n/workspaces/innodata-task-factory/logs/generated/task-1/oracle/2026-12-06__08-37\n-09/result.json\nInspect results by running `harbor view \n/workspaces/innodata-task-factory/logs/generated/task-1/oracle`\nShare results by running `harbor upload \n/workspaces/innodata-task-factory/logs/generated/task-1/oracle/2026-12-06__08-37\n-09`\n\n"
+      }
+    },
+    {
+      "slug": "task-2",
+      "area": "error formatting",
+      "name": "innodata/click-styled-error",
+      "generation": {
+        "slug": "task-2",
+        "repaired": true,
+        "repair_log": [
+          {
+            "attempt": 1,
+            "status": "pass"
+          }
+        ]
+      },
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "nop_pass": true,
+      "oracle_pass": true,
+      "nop_details": {
+        "agent": "nop",
+        "reward": 0.0,
+        "exit_code": 0,
+        "output_tail": "\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 30s\nResults written to \n/workspaces/innodata-task-factory/logs/generated/task-2/nop/2026-12-06__08-37-39\n/result.json\nInspect results by running `harbor view \n/workspaces/innodata-task-factory/logs/generated/task-2/nop`\nShare results by running `harbor upload \n/workspaces/innodata-task-factory/logs/generated/task-2/nop/2026-12-06__08-37-39\n`\n\n"
+      },
+      "oracle_details": {
+        "agent": "oracle",
+        "reward": 1.0,
+        "exit_code": 0,
+        "output_tail": "rials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 23s\nResults written to \n/workspaces/innodata-task-factory/logs/generated/task-2/oracle/2026-12-06__08-38\n-17/result.json\nInspect results by running `harbor view \n/workspaces/innodata-task-factory/logs/generated/task-2/oracle`\nShare results by running `harbor upload \n/workspaces/innodata-task-factory/logs/generated/task-2/oracle/2026-12-06__08-38\n-17`\n\n"
+      }
+    },
+    {
+      "slug": "task-3",
+      "area": "env var fallback",
+      "name": "innodata/click-envvar-default",
+      "generation": {
+        "slug": "task-3",
+        "repaired": true,
+        "repair_log": [
+          {
+            "attempt": 1,
+            "status": "pass"
+          }
+        ]
+      },
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "nop_pass": true,
+      "oracle_pass": true,
+      "nop_details": {
+        "agent": "nop",
+        "reward": 0.0,
+        "exit_code": 0,
+        "output_tail": "\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 30s\nResults written to \n/workspaces/innodata-task-factory/logs/generated/task-3/nop/2026-12-06__08-38-46\n/result.json\nInspect results by running `harbor view \n/workspaces/innodata-task-factory/logs/generated/task-3/nop`\nShare results by running `harbor upload \n/workspaces/innodata-task-factory/logs/generated/task-3/nop/2026-12-06__08-38-46\n`\n\n"
+      },
+      "oracle_details": {
+        "agent": "oracle",
+        "reward": 1.0,
+        "exit_code": 0,
+        "output_tail": "rials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 23s\nResults written to \n/workspaces/innodata-task-factory/logs/generated/task-3/oracle/2026-12-06__08-39\n-23/result.json\nInspect results by running `harbor view \n/workspaces/innodata-task-factory/logs/generated/task-3/oracle`\nShare results by running `harbor upload \n/workspaces/innodata-task-factory/logs/generated/task-3/oracle/2026-12-06__08-39\n-23`\n\n"
+      }
+    },
+    {
+      "slug": "task-4",
+      "area": "parameter type coercion",
+      "name": "innodata/click-csv-type",
+      "generation": {
+        "slug": "task-4",
+        "repaired": true,
+        "repair_log": [
+          {
+            "attempt": 1,
+            "status": "pass"
+          }
+        ]
+      },
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "nop_pass": true,
+      "oracle_pass": true,
+      "nop_details": {
+        "agent": "nop",
+        "reward": 0.0,
+        "exit_code": 0,
+        "output_tail": "\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 30s\nResults written to \n/workspaces/innodata-task-factory/logs/generated/task-4/nop/2026-12-06__08-39-53\n/result.json\nInspect results by running `harbor view \n/workspaces/innodata-task-factory/logs/generated/task-4/nop`\nShare results by running `harbor upload \n/workspaces/innodata-task-factory/logs/generated/task-4/nop/2026-12-06__08-39-53\n`\n\n"
+      },
+      "oracle_details": {
+        "agent": "oracle",
+        "reward": 1.0,
+        "exit_code": 0,
+        "output_tail": "rials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 23s\nResults written to \n/workspaces/innodata-task-factory/logs/generated/task-4/oracle/2026-12-06__08-40\n-30/result.json\nInspect results by running `harbor view \n/workspaces/innodata-task-factory/logs/generated/task-4/oracle`\nShare results by running `harbor upload \n/workspaces/innodata-task-factory/logs/generated/task-4/oracle/2026-12-06__08-40\n-30`\n\n"
+      }
+    },
+    {
+      "slug": "task-5",
+      "area": "group lifecycle hooks",
+      "name": "innodata/click-group-hooks",
+      "generation": {
+        "slug": "task-5",
+        "repaired": true,
+        "repair_log": [
+          {
+            "attempt": 1,
+            "status": "pass"
+          }
+        ]
+      },
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "nop_pass": true,
+      "oracle_pass": true,
+      "nop_details": {
+        "agent": "nop",
+        "reward": 0.0,
+        "exit_code": 0,
+        "output_tail": "\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 30s\nResults written to \n/workspaces/innodata-task-factory/logs/generated/task-5/nop/2026-12-06__08-41-01\n/result.json\nInspect results by running `harbor view \n/workspaces/innodata-task-factory/logs/generated/task-5/nop`\nShare results by running `harbor upload \n/workspaces/innodata-task-factory/logs/generated/task-5/nop/2026-12-06__08-41-01\n`\n\n"
+      },
+      "oracle_details": {
+        "agent": "oracle",
+        "reward": 1.0,
+        "exit_code": 0,
+        "output_tail": "rials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 25s\nResults written to \n/workspaces/innodata-task-factory/logs/generated/task-5/oracle/2026-12-06__08-41\n-42/result.json\nInspect results by running `harbor view \n/workspaces/innodata-task-factory/logs/generated/task-5/oracle`\nShare results by running `harbor upload \n/workspaces/innodata-task-factory/logs/generated/task-5/oracle/2026-12-06__08-41\n-42`\n\n"
+      }
+    }
+  ]
+}

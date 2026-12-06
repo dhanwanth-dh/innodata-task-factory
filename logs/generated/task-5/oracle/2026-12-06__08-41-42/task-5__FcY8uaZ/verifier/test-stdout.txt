@@ -1,0 +1,6 @@
+=== fail_to_pass tests ===
+...                                                                      [100%]
+3 passed in 0.12s
+=== pass_to_pass tests ===
+...                                                                      [100%]
+3 passed in 0.25s

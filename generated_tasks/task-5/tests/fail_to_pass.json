@@ -1,0 +1,5 @@
+[
+  "test_task_5.py::test_group_has_hook_methods",
+  "test_task_5.py::test_before_invoke_hook_called",
+  "test_task_5.py::test_after_invoke_hook_called"
+]

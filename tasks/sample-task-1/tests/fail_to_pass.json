@@ -1,0 +1,5 @@
+[
+  "test_echo_error.py::test_echo_error_exists",
+  "test_echo_error.py::test_echo_error_to_stderr",
+  "test_echo_error.py::test_echo_error_default_err_true"
+]

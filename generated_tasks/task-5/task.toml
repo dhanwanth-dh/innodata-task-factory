@@ -1,0 +1,18 @@
+schema_version = "1.4"
+
+[task]
+name = "innodata/click-group-hooks"
+version = "1.0.0"
+description = "Add before_invoke / after_invoke hooks to Group"
+
+[metadata]
+
+[environment]
+build_timeout_sec = 300.0
+
+[agent]
+timeout_sec = 900.0
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "shared"

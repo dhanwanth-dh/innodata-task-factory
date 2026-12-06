@@ -1,0 +1,18 @@
+=== fail_to_pass tests ===
+F
+=================================== FAILURES ===================================
+___________________________ test_styled_error_exists ___________________________
+
+    def test_styled_error_exists():
+>       assert hasattr(click, "styled_error")
+E       AssertionError: assert False
+E        +  where False = hasattr(click, 'styled_error')
+
+/tests/test_task_2.py:7: AssertionError
+=========================== short test summary info ============================
+FAILED ../../tests/test_task_2.py::test_styled_error_exists - AssertionError:...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.09s
+=== pass_to_pass tests ===
+...                                                                      [100%]
+3 passed in 0.23s

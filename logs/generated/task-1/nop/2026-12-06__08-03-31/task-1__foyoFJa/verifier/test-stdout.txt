@@ -1,0 +1,18 @@
+=== fail_to_pass tests ===
+F
+=================================== FAILURES ===================================
+__________________________ test_validate_range_exists __________________________
+
+    def test_validate_range_exists():
+>       assert hasattr(click, "validate_range")
+E       AssertionError: assert False
+E        +  where False = hasattr(click, 'validate_range')
+
+/tests/test_task_1.py:7: AssertionError
+=========================== short test summary info ============================
+FAILED ../../tests/test_task_1.py::test_validate_range_exists - AssertionErro...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.06s
+=== pass_to_pass tests ===
+...                                                                      [100%]
+3 passed in 0.10s

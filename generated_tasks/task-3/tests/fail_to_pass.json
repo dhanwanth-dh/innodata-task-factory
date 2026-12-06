@@ -1,0 +1,5 @@
+[
+  "test_task_3.py::test_envvar_default_exists",
+  "test_task_3.py::test_envvar_default_reads_env",
+  "test_task_3.py::test_envvar_default_fallback"
+]

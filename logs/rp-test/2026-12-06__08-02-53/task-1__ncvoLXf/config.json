@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "generated_tasks/task-1"
+    },
+    "trial_name": "task-1__ncvoLXf",
+    "trials_dir": "logs/rp-test/2026-12-06__08-02-53",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "6bbca55e-792a-4793-8414-cc5a51465719"
+}

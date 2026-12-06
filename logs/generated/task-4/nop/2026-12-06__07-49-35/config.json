@@ -1,0 +1,14 @@
+{
+    "job_name": "2026-12-06__07-49-35",
+    "jobs_dir": "/workspaces/innodata-task-factory/logs/generated/task-4/nop",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/workspaces/innodata-task-factory/generated_tasks/task-4"
+        }
+    ]
+}

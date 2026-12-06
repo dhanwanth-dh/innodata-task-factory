@@ -1,0 +1,18 @@
+schema_version = "1.4"
+
+[task]
+name = "innodata/click-echo-error"
+version = "1.0.0"
+description = "Add a click.echo_error() convenience function that writes to stderr."
+
+[metadata]
+
+[environment]
+build_timeout_sec = 300.0
+
+[agent]
+timeout_sec = 900.0
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "shared"

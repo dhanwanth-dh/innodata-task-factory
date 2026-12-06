@@ -1,0 +1,8 @@
+{
+    "jobs_dir": "/workspaces/innodata-task-factory/logs/generated/task-3/oracle",
+    "tasks": [
+        {
+            "path": "/workspaces/innodata-task-factory/generated_tasks/task-3"
+        }
+    ]
+}

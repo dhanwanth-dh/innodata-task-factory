@@ -1,0 +1,13 @@
+{
+    "jobs_dir": "logs/rp-test",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "generated_tasks/task-1"
+        }
+    ]
+}

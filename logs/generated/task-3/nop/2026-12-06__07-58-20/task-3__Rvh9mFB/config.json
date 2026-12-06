@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "/workspaces/innodata-task-factory/generated_tasks/task-3"
+    },
+    "trial_name": "task-3__Rvh9mFB",
+    "trials_dir": "/workspaces/innodata-task-factory/logs/generated/task-3/nop/2026-12-06__07-58-20",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "45cd7f38-3327-4997-ac49-ce1b58fca326"
+}

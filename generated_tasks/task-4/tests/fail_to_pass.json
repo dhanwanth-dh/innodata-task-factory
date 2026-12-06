@@ -1,0 +1,5 @@
+[
+  "test_task_4.py::test_csv_type_exists",
+  "test_task_4.py::test_csv_converts_string",
+  "test_task_4.py::test_csv_strips_whitespace"
+]

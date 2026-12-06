@@ -1,0 +1,120 @@
+{
+    "id": "336ea44c-e7d7-4914-bcf5-ee2d4a710b0e",
+    "task_name": "innodata/click-group-hooks",
+    "trial_name": "task-5__s4piiHn",
+    "trial_uri": "file:///workspaces/innodata-task-factory/logs/generated/task-5/nop/2026-12-06__08-31-38/task-5__s4piiHn",
+    "task_id": {
+        "path": "/workspaces/innodata-task-factory/generated_tasks/task-5"
+    },
+    "source": null,
+    "task_checksum": "ae61acb647d6a084d5b884e8aa4daaf179e5c62874d56be6023b9d18829fd106",
+    "config": {
+        "task": {
+            "path": "/workspaces/innodata-task-factory/generated_tasks/task-5",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "task-5__s4piiHn",
+        "trials_dir": "/workspaces/innodata-task-factory/logs/generated/task-5/nop/2026-12-06__08-31-38",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "2c484915-e994-4c62-9295-d583d312cd14",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-06T08:31:39.698360Z",
+    "finished_at": "2026-12-06T08:32:09.427946Z",
+    "environment_setup": {
+        "started_at": "2026-12-06T08:31:40.137903Z",
+        "finished_at": "2026-12-06T08:31:56.147438Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-06T08:31:56.147550Z",
+        "finished_at": "2026-12-06T08:31:56.147644Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-06T08:31:56.147741Z",
+        "finished_at": "2026-12-06T08:31:56.148303Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-06T08:31:56.495134Z",
+        "finished_at": "2026-12-06T08:31:58.571129Z"
+    },
+    "step_results": null
+}

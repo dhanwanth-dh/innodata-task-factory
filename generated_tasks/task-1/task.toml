@@ -1,0 +1,18 @@
+schema_version = "1.4"
+
+[task]
+name = "innodata/click-option-range-validator"
+version = "1.0.0"
+description = "Add click.validate_range() utility"
+
+[metadata]
+
+[environment]
+build_timeout_sec = 300.0
+
+[agent]
+timeout_sec = 900.0
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "shared"

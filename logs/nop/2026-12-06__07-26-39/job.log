@@ -1,0 +1,4 @@
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__d8e96ef5254fce20b2f1749628bf67b6: docker inspect returned 1
+Collecting main service artifacts
+Skipping image OS validation for hb__0426e3344b0c23fc82de597d5012c6cc: docker inspect returned 1
